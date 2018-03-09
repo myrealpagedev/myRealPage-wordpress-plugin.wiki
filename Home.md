@@ -15,13 +15,13 @@ Embeds myRealPage responsive IDX and Listings solution into WordPress. Uses shor
 Visit our [Learning Center](http://training.myrealpage.com/wordpress-faq " myRealPage Learning Center | Frequently Asked Questions About The Wordpress Plugin") to learn more about using the plugin. 
 
   
-** Installation **
+**Installation**
 
 1. Unzip and upload to the `/wp-content/plugins/` directory
 2. Activate the plugin through the 'Plugins' menu in WordPress
 3. Place short codes in your pages/posts
 
-** Frequently Asked Questions **
+**Frequently Asked Questions**
 
 = Why are my listings not showing up? =
 
