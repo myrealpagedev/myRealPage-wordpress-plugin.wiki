@@ -31,14 +31,6 @@ Your account may have some missing parts. Please contact myRealPage at support@m
 
 You may have accidentally deactivated your myRealPage IDX Listings plugin. Please make sure it is active and updated. 
 
-
-** Screenshots **
-
-1. The Login Screen - Your myRealPage Username and password required
-2. Short code generator
-3. A sample short code
-
-
 ** Changelog **
 = 0.9.20 =
 *  Added new classes for better styling support
