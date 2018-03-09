@@ -112,13 +112,13 @@ To view the real estate boards myRealPage has a listings feed in, please view ou
 Visit our [Learning Center](http://training.myrealpage.com/wordpress-faq " myRealPage Learning Center | Frequently Asked Questions About The Wordpress Plugin") to learn more about using the plugin. 
 
   
-== Installation ==
+**Installation**
 
 1. Unzip and upload to the `/wp-content/plugins/` directory
 2. Activate the plugin through the 'Plugins' menu in WordPress
 3. Place short codes in your pages/posts
 
-== Frequently Asked Questions ==
+**Frequently Asked Questions**
 
 = Why are my listings not showing up? =
 
@@ -129,14 +129,10 @@ Your account may have some missing parts. Please contact myRealPage at support@m
 You may have accidentally deactivated your myRealPage IDX Listings plugin. Please make sure it is active and updated. 
 
 
-== Screenshots ==
-
-1. The Login Screen - Your myRealPage Username and password required
-2. Short code generator
-3. A sample short code
 
 
-== Changelog ==
+
+**Changelog**
 = 0.9.20 =
 *  Added new classes for better styling support
 
@@ -164,31 +160,31 @@ You may have accidentally deactivated your myRealPage IDX Listings plugin. Pleas
 = 0.9.10 =
 * The final push to responsive listings. 
 
-== Upgrade Notice ==
 
 
-== Other Notes ==
 
-This is a free plugin which requires you to obtain a paid subscription from [myRealPage](http://myrealpage.com/plans-pricing.html "Real Estate Agent Website Pricing - IDX Website Packages | myRealPage")
+**Other Notes**
+
+This is a free plugin which requires you to obtain a paid subscription from [myRealPage](http://myrealpage.com/pricing "Real Estate Agent Website Pricing - IDX Website Packages | myRealPage")
 
 In order to sign up for [myRealPage](http://myrealpage.com/ "Realtor Websites - Real Estate Websites for Agents | myRealPage"), you must hold a valid real estate license. 
 
 To view the real estate boards myRealPage has a listings feed in, please view our [Supported Boards](http://training.myrealpage.com/listing-importing-systems-supported-real-estate-boards "Listing Importing Systems & Supported Real Estate Boards | myRealPage Learning Center")
 
 
-== Please Note ==
+**Please Note**
 
 * Support will only be provided for clients of myRealPage with a Wordpress Plugin Subscription.
 
 * For more information on myRealPage, please visit us [myRealPage](http://myrealpage.com/ "Realtor Websites - Real Estate Websites for Agents | myRealPage") .
 
 
-== Known Server Conflicts ==
+**Known Server Conflicts**
 
 * Our plugin has been known to not function 100% when hosted on the [WP-Engine](http://wpengine.com/) Server.
 
 
-== Known Plugin Conflicts ==
+**Known Plugin Conflicts**
 
 1. [SEO Friendly Image](http://wordpress.org/plugins/seo-image)
 
