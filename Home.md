@@ -31,7 +31,8 @@ Your account may have some missing parts. Please contact myRealPage at support@m
 
 You may have accidentally deactivated your myRealPage IDX Listings plugin. Please make sure it is active and updated. 
 
-** Changelog **
+**Changelog**
+
 = 0.9.20 =
 *  Added new classes for better styling support
 
