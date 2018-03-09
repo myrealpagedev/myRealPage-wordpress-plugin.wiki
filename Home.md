@@ -60,10 +60,9 @@ You may have accidentally deactivated your myRealPage IDX Listings plugin. Pleas
 = 0.9.10 =
 * The final push to responsive listings. 
 
-** Upgrade Notice **
 
 
-** Other Notes **
+**Other Notes**
 
 This is a free plugin which requires you to obtain a paid subscription from [myRealPage](http://myrealpage.com/plans-pricing.html "Real Estate Agent Website Pricing - IDX Website Packages | myRealPage")
 
@@ -72,19 +71,19 @@ In order to sign up for [myRealPage](http://myrealpage.com/ "Realtor Websites - 
 To view the real estate boards myRealPage has a listings feed in, please view our [Supported Boards](http://training.myrealpage.com/listing-importing-systems-supported-real-estate-boards "Listing Importing Systems & Supported Real Estate Boards | myRealPage Learning Center")
 
 
-** Please Note **
+**Please Note**
 
 * Support will only be provided for clients of myRealPage with a Wordpress Plugin Subscription.
 
 * For more information on myRealPage, please visit us [myRealPage](http://myrealpage.com/ "Realtor Websites - Real Estate Websites for Agents | myRealPage") .
 
 
-** Known Server Conflicts **
+**Known Server Conflicts**
 
 * Our plugin has been known to not function 100% when hosted on the [WP-Engine](http://wpengine.com/) Server.
 
 
-** Known Plugin Conflicts **
+**Known Plugin Conflicts**
 
 1. [SEO Friendly Image](http://wordpress.org/plugins/seo-image)
 
